@@ -1,0 +1,47 @@
+---
+aliases: ["Delta3R: Delta Memory for Streaming 3D Reconstruction"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.31363"
+url: "http://arxiv.org/abs/2612.31363v1"
+published: "2026-12-18T18:59:56Z"
+ingested: "2026-12-21T14:21:02Z"
+authors:
+  - "Yang Liu"
+  - "Zhenwei Wang"
+  - "Yijia Guo"
+  - "Pengfei Wang"
+  - "Chenjie Cao"
+  - "Junta Wu"
+  - "Penghao Zhao"
+  - "Jinhao Zhang"
+  - "Junran Peng"
+  - "Tengfei Wang"
+  - "Chunchao Guo"
+  - "Zhaoxiang Zhang"
+---
+
+# Delta3R: Delta Memory for Streaming 3D Reconstruction
+
+## Abstract
+
+> Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams.
+> Its central challenge is to preserve long- and short-range geometric evidence with bounded
+> memory and per-frame computation, while limiting error accumulation over long sequences. To
+> address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-
+> wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in
+> an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables
+> bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the
+> bespoke chunkwise update implementation, it reduces module-level peak memory by approximately
+> 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory
+> with local correspondence, while intermediate camera supervision and residual relative pose
+> refinement support geometric feature learning and trajectory estimation. On the extended
+> SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses
+> competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud
+> F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the
+> strongest competing result for each metric. Additional reconstruction results are presented in
+> the supplementary videos.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
