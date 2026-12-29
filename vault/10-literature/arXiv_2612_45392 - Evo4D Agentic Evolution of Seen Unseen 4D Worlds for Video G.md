@@ -1,0 +1,45 @@
+---
+aliases: ["Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.45392"
+url: "http://arxiv.org/abs/2612.45392v1"
+published: "2026-12-28T18:59:52Z"
+ingested: "2026-12-29T14:36:28Z"
+authors:
+  - "Shangzhe Di"
+  - "Zeren Jiang"
+  - "Junyu Xie"
+  - "Dima Damen"
+  - "Andrew Zisserman"
+  - "Chuhan Zhang"
+  - "Tengda Han"
+---
+
+# Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
+
+## Abstract
+
+> Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing
+> actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras.
+> We trace this failure to state representation: these models passively cache past observations
+> rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We
+> present Evo4D, an agentic framework that represents the world explicitly as an executable 4D
+> scene program in Blender. Given a first frame and a prompt, a coding agent reconstructs the
+> visible 3D scene, extends it into unseen regions, and evolves its dynamics over time through
+> scripted motion and physics simulation. An independent critic agent audits the constructed scene
+> and motion programs against rubrics derived from the inputs, routing failures back for closed-
+> loop revision. Virtual cameras then render the verified 4D scene along target trajectories into
+> proxy videos, which an off-the-shelf video model translates into photorealistic footage with
+> faithful camera control. Because every camera observes one shared 4D world, off-screen events
+> progress continuously in time and synchronized views agree across space. We also introduce
+> GloMo-Bench, a benchmark for out-of-view world evolution under global object motion in single-
+> and multi-view settings. Beyond static object permanence, it evaluates whether off-screen
+> dynamics evolve coherently, requiring subjects that leave the frame to reach expected
+> destinations while vacated regions remain empty. Using only off-the-shelf models, Evo4D achieves
+> state-of-the-art performance, substantially improving task success on STEVO-Bench and the
+> overall score on GloMo-Bench in both settings.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
