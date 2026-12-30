@@ -1,0 +1,42 @@
+---
+aliases: ["Bridging Perceptual and Analytic Dynamics via Function Alignment"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.47187"
+url: "http://arxiv.org/abs/2612.47187v1"
+published: "2026-12-29T18:59:37Z"
+ingested: "2026-12-30T13:43:20Z"
+authors:
+  - "Yuxuan Wu"
+  - "Gus Xia"
+---
+
+# Bridging Perceptual and Analytic Dynamics via Function Alignment
+
+## Abstract
+
+> Human modeling of complex processes often involves multiple representations that capture
+> different aspects of the same underlying reality. Information available in one representation
+> can help us predict how another will evolve. Many approaches exploit this relationship by
+> mapping the representations into a shared space and predicting their evolution with a single
+> model. Yet the predictive functions best suited to these representations may differ considerably
+> in their structure and inductive biases. We study how to preserve these functions while sharing
+> information across representations. We consider two temporally paired representations of a
+> physical process: high-dimensional perceptual observations and analytic states that capture
+> physical regularities. We learn the perceptual dynamics from data and specify the analytic
+> dynamics through explicit rules. We propose bidirectional function alignment, coupling the two
+> predictors through independently trained adapters. Each adapter allows one predictor to use the
+> other's history to correct errors it would otherwise make in isolation. Given an initial
+> sequence of paired observations and states, the two predictors generate their respective
+> trajectories without further observations. Each prediction then becomes part of the history on
+> which both predictors rely. We analyze when a shared feature space constrains joint prediction
+> and how errors propagate through this feedback loop. Across four settings ranging from
+> controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean
+> and final-step errors in both domains than two unified baselines. By disabling each direction in
+> turn, we show that a predictor can benefit from the corrections it supplies. We call for a
+> broader view of multimodal alignment that encompasses both the representations of a process and
+> the functions that predict its evolution.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
