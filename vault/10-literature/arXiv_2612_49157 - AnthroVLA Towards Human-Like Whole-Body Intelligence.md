@@ -1,0 +1,52 @@
+---
+aliases: ["AnthroVLA: Towards Human-Like Whole-Body Intelligence"]
+tags: [literature/arxiv, status/triage]
+arxiv_id: "2612.49157"
+url: "http://arxiv.org/abs/2612.49157v1"
+published: "2026-12-30T18:59:49Z"
+ingested: "2026-12-31T13:56:09Z"
+authors:
+  - "Xuchuan Chen"
+  - "Zekun Qi"
+  - "Yintianrun Zhang"
+  - "Ruixi Yu"
+  - "Dairu Liu"
+  - "Luyang Niu"
+  - "Yuxuan Wan"
+  - "Weiheng Liu"
+  - "Zekai Li"
+  - "Chenghuai Lin"
+  - "Yingsheng Zhang"
+  - "Zhuo Cao"
+  - "He Wang"
+  - "Li Yi"
+---
+
+# AnthroVLA: Towards Human-Like Whole-Body Intelligence
+
+## Abstract
+
+> Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots
+> their motion often remains jerky, pauses between action chunks, and deviates from the planned
+> trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI):
+> spatially, they coordinate the whole body to accomplish a task, and temporally, they move
+> smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at
+> human-like WBI. Since a task constrains the body only through hand-object contact and foot
+> placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and
+> ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body
+> tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-
+> like motion for the rest of the body. Because a walking robot predicts each action chunk in a
+> body frame that keeps moving while the chunk is executed and continued, anchored real-time
+> chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to
+> the next without pausing. We show that this requires localization to be consistent between
+> training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA
+> completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations
+> each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is
+> smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as
+> smoothly as within them, whereas common execution schemes jump about ten times more in
+> simulation.
+
+---
+## Reading Notes
+*Annotations below. Update the status tag as you triage; the arxiv_id frontmatter must survive edits - it is the dedup key.*
+
